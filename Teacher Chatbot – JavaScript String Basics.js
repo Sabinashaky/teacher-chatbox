@@ -40,4 +40,4 @@ console.log(learningIsFunSentence.indexOf("Learning"));
 console.log(learningIsFunSentence.indexOf("fun"));
 console.log(learningIsFunSentence.indexOf("learning"));
 
-console.log("I hope you enjoyed learning today.");  description of this code with titlw
+console.log("I hope you enjoyed learning today."); 
